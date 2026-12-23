@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thanh Khải — Dự án web</title>
+<meta name="description" content="Hai ứng dụng web của Thanh Khải. Ôn từ vựng TOEIC và điều hành Bingo song ngữ Việt – Nhật.">
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:0 6vw;color:#142e30;background:#faf9f4;font:17px/1.6 system-ui,sans-serif;max-width:1380px}
+nav,footer,.links,section{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}nav,footer{padding:24px 0;font-size:15px;border-bottom:1px solid #ccd2ca}
+a{color:inherit;text-underline-offset:5px}a:hover{color:#00745c}b,small{font:bold 13px/1.5 monospace;letter-spacing:.08em}
+nav strong{font-size:19px}header{padding:7vw 0 5vw}h1{font-size:clamp(44px,8vw,108px);letter-spacing:-.067em;line-height:1.08;margin:15px 0 24px}em{font:italic 1em Georgia;color:#08705e}
+header p{font-size:clamp(19px,2vw,26px);max-width:705px;margin:0}section{border-top:1px solid #bbc9c2;padding:46px 0;gap:5%}article{flex:1;min-width:0}
+h2{font-size:clamp(32px,4vw,58px);line-height:1.1;letter-spacing:-.05em;margin:14px 0}p{color:#3d5352}small{color:#086457}
+.links{justify-content:flex-start;font-size:15px;font-weight:650;margin-top:26px}.links a:first-child{background:#153939;color:white;padding:11px 21px;border-radius:30px;text-decoration:none}.links a:first-child:hover{background:#09715e}
+figure{margin:0;width:49%;aspect-ratio:1.3;display:grid;place-items:center;border-radius:24px;background:radial-gradient(#ffffff35 1px,transparent 1px) 0 0/16px 16px,#146658;container-type:inline-size;overflow:hidden}
+.card{background:#fffcf2;width:68%;padding:5% 6%;transform:rotate(-6deg);box-shadow:8px 10px #b6e491,16px 20px #163e36;border-radius:4cqw;font-size:4cqw}.card span{font:italic 12cqw Georgia;display:block;margin:4% 0}.card div{border-top:1px solid #bbb;padding-top:5%}.card b{font-size:2.5cqw}
+.gala{background:#ffca84}.grid{display:grid;grid-template-columns:repeat(5,1fr);width:65%;gap:1cqw;background:#382943;color:white;padding:3cqw;border-radius:4cqw;transform:rotate(6deg);box-shadow:0 2cqw #d57545}
+i{font:bold 4cqw/1 system-ui;aspect-ratio:1;display:grid;place-items:center;border-radius:50%}i:nth-child(n+6){background:#fff7e9;color:#382943}i:nth-child(4n+6),i:nth-child(18){background:#ff845d}
+details{font-size:15px}summary{cursor:pointer;font-weight:600}footer{border-top:1px solid #bbc9c2;border-bottom:none}
+@media(max-width:760px){section{display:block;padding:30px 0}figure{width:100%;margin-bottom:26px}header{padding:48px 0}nav{gap:8px}}
+html{scroll-behavior:smooth}body{background:white;color:#19264b;max-width:1360px;padding:0 5vw}
+nav{border:0;padding:20px 0;justify-content:start}nav strong{margin-right:auto}nav strong span{background:#513ad1;color:white;padding:9px;border-radius:12px;margin-right:8px}
+nav a{text-decoration:none;font-weight:600}nav a:last-child{border:1px solid #dddfee;padding:8px 16px;border-radius:24px}
+header{text-align:center;background:radial-gradient(#6a5ce119 1px,transparent 1px) 0 0/18px 18px,#f4f2ff;border-radius:30px;padding:52px 18px}
+header small{color:#513ad1}h1{font-size:clamp(38px,5.5vw,76px);letter-spacing:-.055em;margin:13px 0 18px}em{font:inherit;color:#583fd1}
+header p{font-size:clamp(16px,1.6vw,20px);margin:auto;max-width:610px;color:#505979}
+header .links{justify-content:center}.links a:first-child,button{background:#513ad1;color:white;border:0;border-radius:12px;font:600 15px system-ui;cursor:pointer;padding:13px 19px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:32px 0}
+section{display:block;border:1px solid #dfe3ed;padding:14px;border-radius:26px;box-shadow:0 7px 26px #28356709;min-width:0}
+figure{width:100%;aspect-ratio:2.05;border-radius:16px;margin:0}.card{width:51%;font-size:3cqw}.card span{font-size:8cqw}.grid{width:43%;gap:.5cqw;padding:2cqw}i{font-size:2.7cqw}
+article{padding:22px 12px 12px}h2{font-size:34px;margin:9px 0}article p{font-size:16px;margin:12px 0 18px}
+summary{padding:12px 0;border-top:1px solid #eaecf2;color:#4334ab}details:last-of-type{border-bottom:1px solid #eaecf2}
+button{background:#153939;margin:6px 5px 6px 0}button:hover{background:#513ad1}output{display:block;font-weight:600;padding-bottom:12px}
+@media(max-width:800px){main{grid-template-columns:1fr}nav a[href="#projects"]{display:none}header{padding:36px 15px}article{padding:18px 5px 8px}.links{gap:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<nav><strong><span>TK</span>Thanh Khải</strong><a href="#projects">Dự án</a><a href="https://github.com/Thanh-Khai">GitHub ↗</a></nav>
+<header><small>THANH KHẢI　 /　 WEB PORTFOLIO</small>
+<h1>Ứng dụng web cho<br><em>học tập và sự kiện</em></h1>
+<p>Mình biến tài liệu tiếng Anh thành bài luyện tập và xây dựng bàn quay Bingo song ngữ cho người dẫn chương trình.</p>
+<div class="links"><a href="#projects">Khám phá hai dự án ↓</a><a href="https://github.com/Thanh-Khai?tab=repositories">Kho mã GitHub ↗</a></div></header>
+<main id="projects">
+<section>
+<figure aria-label="Minh họa thẻ học từ vựng"><div class="card" lang="en"><b>TOEIC　 /　 01</b><span>achieve</span><div lang="vi">đạt được</div></div></figure>
+<article><small>01　 /　HỌC TẬP</small><h2>TOEIC 2026</h2>
+<p>Từ một tệp tài liệu, người học có thể ôn bằng thẻ từ, nghe phát âm và làm trắc nghiệm. Đánh dấu những từ đã thuộc để tập trung vào phần cần ôn thêm.</p>
+<details><summary>Cách cập nhật bài học</summary><p>Khi có tệp DOCX, PDF có lớp văn bản hoặc TXT mới trong thư mục inbox, GitHub Actions xử lý nội dung rồi cập nhật GitHub Pages. Câu ví dụ được ghép với từ đứng ngay trước nó.</p></details>
+<details><summary>Thử một câu từ vựng</summary><p lang="en">The team worked together to ___ its sales target.</p>
+<button>achieve</button><button>attend</button><button>approve</button><output id="answer" aria-live="polite"></output></details>
+<div class="links"><a href="https://thanh-khai.github.io/TOEIC_2026/">Mở ứng dụng ↗</a><a href="https://github.com/Thanh-Khai/TOEIC_2026/blob/main/scripts/build.py">Xem mã Python</a></div></article>
+</section>
+<section>
+<figure class="gala" aria-label="Minh họa thẻ Bingo"><div class="grid"><i>B</i><i>I</i><i>N</i><i>G</i><i>O</i><i>3</i><i>19</i><i>33</i><i>48</i><i>72</i><i>8</i><i>17</i><i>36</i><i>51</i><i>65</i><i>1</i><i>29</i><i>★</i><i>60</i><i>68</i><i>14</i><i>25</i><i>42</i><i>47</i><i>62</i><i>6</i><i>23</i><i>39</i><i>53</i><i>74</i></div></figure>
+<article><small>02　 /　SỰ KIỆN</small><h2>Bingo Gala</h2>
+<p>Một công cụ cho cả ban tổ chức và MC. Tạo thẻ để in trước buổi tiệc, rồi chuyển sang bảng quay số có âm thanh và hướng dẫn song ngữ Việt – Nhật.</p>
+<details><summary>Vì sao kết quả không bị trùng?</summary><p>Mỗi ván bắt đầu với 75 số. JavaScript chọn một số từ danh sách còn lại trước khi chạy hiệu ứng. Sau khi công bố kết quả, ứng dụng loại số đó khỏi danh sách và khóa nút quay khi hết số.</p></details>
+<details><summary>Thử quay số trên trang này</summary><button id="draw">Quay số</button><button id="reset">Ván mới</button><output aria-live="polite" id="result">Còn 75 số</output></details>
+<div class="links"><a href="https://thanh-khai.github.io/bingo-gala/">Thử quay số ↗</a><a href="https://github.com/Thanh-Khai/bingo-gala">Mã nguồn</a></div></article>
+</section></main>
+<footer>Thanh Khải · HTML / CSS / JavaScript<a href="https://github.com/Thanh-Khai?tab=repositories">Tất cả dự án trên GitHub ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+document.querySelectorAll('article:first-of-type button').forEach(b=>{
+ if(!b.id)b.onclick=()=>el('answer').textContent=b.textContent==='achieve'?'Chính xác! “Achieve a target” nghĩa là đạt mục tiêu.':'Thử lại nhé. Hãy chọn động từ có nghĩa là “đạt được”.'
+});
+let pool;
+function resetGame(){pool=Array.from({length:75},(_,i)=>i+1);el('draw').disabled=false;el('result').textContent='Còn 75 số'}
+el('draw').onclick=()=>{if(!pool.length)return;const [n]=pool.splice(Math.floor(Math.random()*pool.length),1);el('result').textContent='Số '+n+' · Còn '+pool.length+' số';el('draw').disabled=!pool.length};
+el('reset').onclick=resetGame;resetGame();
+</script></html>
